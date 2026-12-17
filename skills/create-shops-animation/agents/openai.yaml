@@ -1,0 +1,14 @@
+interface:
+  display_name: Шопсы — рекламные 3D-ролики
+  short_description: Персонажи, раскадровка и промпты для Seedance
+  default_prompt: 'Используй $create-shops-animation: подготовь рекламный 3D-ролик
+    для моего товара от идеи до промпта Seedance.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

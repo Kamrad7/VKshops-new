@@ -1,0 +1,13 @@
+interface:
+  display_name: Ozon Shops Posts
+  short_description: Создание шопсов для Ozon Trend Pro
+  default_prompt: Напиши шопс для Ozon по фото товара и заданному сюжету
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Шопсы на основе отзывов
+  short_description: Истории и хуки для VK и Ozon из отзывов
+  default_prompt: Разбери отзывы о товаре, предложи три разные первые строки и напиши
+    шопс.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
